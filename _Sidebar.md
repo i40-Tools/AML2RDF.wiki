@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Installation: Compiling Source]]
+[[Installation: Source Code]]
 
 [[Importing Data]]
 
