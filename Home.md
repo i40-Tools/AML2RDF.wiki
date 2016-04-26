@@ -6,6 +6,6 @@ AML2RDF needs **Maven 3.0** and **Java 1.7**, download from http://www.oracle.co
 
 The normal AML2RDF workflow:
 
-1. Install AML2RDF [[Installation: Source Code]]
+1. Install AML2RDF [[Installation: Compiling Source]]
 1. Selecting AML files [[Importing Data]]
 1. Integrating the Data [[Transforming Data]]
