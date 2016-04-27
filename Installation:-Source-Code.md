@@ -3,8 +3,8 @@ AML2RDF is a java based tool. It can be launched using desktop both in Windows a
 Topics:
 * [System Requirements](#system-requirements)
 * [Downloading](#downloading)
-* [Compiling](#compiling-and-installing-karma)
-* [Running Karma](#running-karma)
+* [Compiling](#Compiling-and-Installing AML2RDF)
+* [Running AML2RDF](#Running-AML2RDF)
 
 ## System Requirements
 
@@ -34,8 +34,8 @@ Things you need to compile AML2RDF
 1. Open Eclipse and import Project.
 
 ## Running AML2RDF
-AML2RDf can be launched from desktop if you are using binary for windows.
+AML2RDF can be launched from desktop if you are using binary for windows.
 
-To run Karma from Eclipse:
-1. Import project
-1. Run project as Java.
+To run AML2RDF from Eclipse:  
+1. Import project  
+1. Run project as Java.  
