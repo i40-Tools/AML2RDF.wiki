@@ -4,7 +4,7 @@ Topics:
 * [System Requirements](#system-requirements)
 * [Downloading](#downloading)
 * [Compiling](#compiling-and-installing-AML2RDF)
-* [Running AML2RDF](#running-AML2RDF)
+* [Running AML2RDF](#Running-AML2RDF)
 
 ## System Requirements
 
@@ -24,7 +24,7 @@ AML2RDF is written in Java and will run on Mac, Linux and Windows. To install AM
 You can also clone or fork the repository at:
 https://github.com/i40-Tools/AML2RDF
 or download the executable binary:
-https://drive.google.com/file/d/0B7FScfr1FLRDMF9JbHJEeXl3VUk/view?usp=sharing
+[Binary](https://drive.google.com/file/d/0B7FScfr1FLRDMF9JbHJEeXl3VUk/view?usp=sharing)
 
 ## Compiling and Installing AML2RDF
 
@@ -33,7 +33,8 @@ Things you need to compile AML2RDF
 1. Clone the Github repository.
 1. Open Eclipse and import Project.
 
-## Running AML2RDF
+## Running AML2RDF  
+
 AML2RDF can be launched from desktop if you are using binary for windows.
 
 To run AML2RDF from Eclipse:  
