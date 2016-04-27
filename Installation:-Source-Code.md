@@ -3,8 +3,8 @@ AML2RDF is a java based tool. It can be launched using desktop both in Windows a
 Topics:
 * [System Requirements](#system-requirements)
 * [Downloading](#downloading)
-* [Compiling](#Compiling-and-Installing AML2RDF)
-* [Running AML2RDF](#Running-AML2RDF)
+* [Compiling](#Compiling and Installing AML2RDF)
+* [Running AML2RDF](#Running AML2RDF)
 
 ## System Requirements
 
